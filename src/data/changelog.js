@@ -1,6 +1,17 @@
 // Newest first. Add a new entry every time the version in package.json goes up.
 export const RELEASES = [
   {
+    version: '1.0.12',
+    date: '2026-12-09',
+    title: 'Study tab',
+    items: [
+      'Quiz on mission points, mission names, FLL terms, precision tokens, and Innovation stages',
+      'Missions cheat sheet with points, bags, and the no-equipment rule',
+      'Glossary of FLL terms with search',
+      'Innovation stage guide with what to think about',
+    ],
+  },
+  {
     version: '1.0.11',
     date: '2026-11-18',
     title: 'Our project summary',

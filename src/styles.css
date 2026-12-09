@@ -510,6 +510,22 @@ textarea { resize: vertical; }
 .sub-card h3 { font-size: 16px; }
 @media (max-width: 480px) { .stepper { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; } .step { font-size: 9px; min-height: 52px; } }
 
+/* ---------- Study ---------- */
+.quiz { gap: 14px; }
+.quiz-q { font-family: var(--display); font-size: 22px; line-height: 1.2; text-transform: none; }
+.quiz-choices { display: grid; gap: 8px; }
+.quiz-choices .option { justify-content: space-between; }
+.quiz-choices .option.right { border-color: var(--green); color: var(--green); }
+.quiz-choices .option.wrong { border-color: var(--red); color: var(--red); }
+.quiz-done { justify-items: center; text-align: center; }
+.sheet-list { display: grid; gap: 12px; }
+@media (min-width: 720px) { .sheet-list { grid-template-columns: 1fr 1fr; } }
+.glossary { display: grid; gap: 0; margin: 0; }
+.glossary > div { padding: 10px 0; border-bottom: 1px dashed var(--line); display: grid; gap: 4px; }
+.glossary dt { font: 700 15px var(--body); color: var(--green); }
+.glossary dd { margin: 0; color: var(--ink); }
+.center-text { text-align: center; }
+
 /* ---------- Credit pill ---------- */
 .credit {
   display: flex; align-items: center; gap: 8px; width: fit-content;

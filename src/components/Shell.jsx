@@ -14,6 +14,7 @@ import Judging from '../pages/Judging'
 import Gear from '../pages/Gear'
 import Requests from '../pages/Requests'
 import Innovation from '../pages/Innovation'
+import Study from '../pages/Study'
 import Admin from '../pages/Admin'
 
 const TABS = [
@@ -24,6 +25,7 @@ const TABS = [
   { id: 'log', label: 'Daily log', component: DailyLog },
   { id: 'chat', label: 'Chat', component: Chat },
   { id: 'judging', label: 'Judging', component: Judging },
+  { id: 'study', label: 'Study', component: Study },
   { id: 'gear', label: 'Gear', component: Gear },
   { id: 'innovation', label: 'Innovation', component: Innovation },
   { id: 'requests', label: 'Requests', component: Requests },
